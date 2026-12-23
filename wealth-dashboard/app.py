@@ -3,7 +3,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 st.set_page_config(page_title="India private wealth competition", layout="wide")
-D = "data/"
+D = __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), 'data') + '/'
 facts = pd.read_csv(D + "facts.csv")
 derived = pd.read_csv(D + "derived.csv")
 firms = pd.read_csv(D + "firms.csv")
