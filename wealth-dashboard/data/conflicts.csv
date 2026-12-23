@@ -1,0 +1,13 @@
+firm,item,what_differs,how_handled,source_ids
+360 ONE,"Cost-to-income, Q2 FY27",One source says it rose to 54.2% from 51.3%; another says it fell to 51.5% from 54.3%.,Left out of conclusions. Check the company deck.,S06;S07
+360 ONE,"Wealth profit, Q2 FY27",One source shows wealth PBT 206 crore (-40.2%); another shows wealth operating PBT 326 crore (+30.2%).,Left out. The two may use different definitions.,S06;S07
+360 ONE,Group AUM growth,"Reported +31.0%, but last year's published AUM implies +33.9%.",Reported figure shown; base looks restated.,S05;S01
+Nuvama,ARR share of Nuvama Private revenue,68% in a presentation summary versus about 64% on the call.,"Both shown, low confidence.",S12;S14
+Nuvama,Aggregator unit errors,"One site printed Nuvama Wealth figures in 'US$ crore' (for example 36.1 crore for 3,289 crore).",That site was not used for amounts.,S13
+Anand Rathi Wealth,Profit,Adjusted PAT +22.2% versus reported PAT -10.65%.,Both published and both shown.,S16;S19;S53
+Motilal Oswal PWM,Relationship managers,443 in the Q2 FY27 release summary versus 615 in the Q1 FY26 deck.,Count marked low confidence; no AUM-per-RM computed.,S22;S24
+Motilal Oswal PWM,AUM perimeter,The Q2 FY27 release summary lists private wealth AUM of about 3 lakh crore beside a group 'total AUM' of about 2.23 lakh crore.,Likely different perimeters; verify in the deck.,S22
+Kotak Private,Relationship value unit,The Q2 FY27 deck extract shows 13.6 lakh with the unit cut off.,"Read as lakh crore from the earlier decks (10.8 in Mar, 12.7 in Jun).",S26;S27;S28
+Kotak Private,Euromoney AUM figure,"An award summary quotes 6.4 billion dollars of AUM, far below the bank's own 9.2 lakh crore relationship value.",Not used.,S45;S29
+InCred Wealth,Relationship managers,400+ on the website versus 700+ in press.,Website figure used.,S33;S35
+Market,Market-size estimates,India private banking revenue pool of 4.3 billion dollars (2026) versus a wealth-management 'market' of 189 billion dollars.,Not used for share. Definitions differ.,S43;S44

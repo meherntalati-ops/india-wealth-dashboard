@@ -1,0 +1,35 @@
+firm,verdict,theme,finding,evidence_type,source_ids
+360 ONE,Doing right,Growth engine,"Wealth ARR AUM is 2,52,627 crore, +24.3% YoY, with 10,990 crore of wealth net flows in the quarter.",Fact,S04;S01;S07
+360 ONE,Doing right,Shift to recurring fees,ARR revenue grew 27.4% against total revenue growth of 17.4%; ARR is about 79% of revenue (derived).,Fact,S06
+360 ONE,Doing right,Sticky clients,Company-wide attrition under 0.5% of clients and 0.25% of AUM; about two-thirds of net flows came from existing clients.,Company claim,S07
+360 ONE,Doing right,Global channel,UBS collaboration flows targeted at 600 to 650 million dollars in FY27.,Company target,S07;S05
+360 ONE,Watch-out,Profit lagging revenue,"PAT 302 crore, -4.4% YoY, while revenue rose 17.4%. Mark-to-market gains fell 31.7%.",Fact,S06
+360 ONE,Watch-out,Cost ratio unclear,Two sources give opposite readings of the cost-to-income ratio (54.2% vs 51.5%). Check the company deck before concluding.,Needs verification,S06;S07
+Nuvama,Doing right,Record flows in both arms,"Nuvama Private ARR net new money of 4,986 crore and Nuvama Wealth managed-product flows of 3,289 crore, both records.",Fact,S12;S13
+Nuvama,Doing right,Profit and returns,"Operating PAT 319 crore, +26% YoY; ROE about 29%.",Fact,S14
+Nuvama,Doing right,Diversified earnings,Asset services client assets of 1.64 lakh crore (+55% YoY) with revenue up roughly 50% YoY adds a second engine beyond wealth.,Fact,S49;S11
+Nuvama,Doing right,RM productivity,"Wealth RMs are about 1,250 versus 1,300+ two years ago while wealth management client assets rose from 3.06 to 3.71 lakh crore.",Derived,S08;S50
+Nuvama,Watch-out,Slowest headline growth,"Wealth management client assets +16% YoY, the lowest of the four peers that give a YoY figure. Much of the base does not earn recurring fees.",Fact,S11;S48
+Nuvama,Watch-out,Leverage,Debt-to-equity about 2.9x versus management comfort of 2.5x; no H1 dividend.,Fact,S14
+Nuvama,Watch-out,Fast-growing loan book,"Wealth loan book +60% to 6,360 crore, faster than assets. Credit quality is the thing to watch.",Inference,S13
+Anand Rathi Wealth,Doing right,Record inflows,"Net inflows of 4,186 crore, +39% YoY, in a quarter where AUM rose 18.4%.",Fact,S17;S18
+Anand Rathi Wealth,Doing right,RM productivity,"AUM per RM of 246 crore versus 231 a year ago, with 431 RMs (+45).",Fact,S18
+Anand Rathi Wealth,Doing right,Sticky clients,Client AUM attrition of 0.17% in the quarter; top-100 clients have 60 to 70% of their wallet with the firm.,Company claim,S21;S20
+Anand Rathi Wealth,Watch-out,Earnings-quality gap,"Adjusted PAT +22.2% (121.9 crore) but reported PAT 89.26 crore, -10.65%. The gap is fair-value gains and share-option costs.",Fact,S19;S16;S53
+Anand Rathi Wealth,Watch-out,Equity-market dependence,"Equity mutual funds were 68.5% of net inflows (derived), so flows lean on equity-market sentiment.",Inference,S17
+Motilal Oswal PWM,Doing right,Fastest AUM growth,"Private wealth AUM about 3 lakh crore, +58% YoY, the fastest of the four peers reporting growth.",Fact,S22
+Motilal Oswal PWM,Doing right,Capacity and lending,"RMs +15% to 443 and lending book +90% to 7,333 crore.",Fact (RM count low confidence),S22
+Motilal Oswal PWM,Doing right,Group profit engine,"Asset and private wealth together are 58% of group operating profit, which grew 43%.",Fact,S22;S25
+Motilal Oswal PWM,Watch-out,Monetisation lag,AUM +58% but ARR AUM +28% and PAT only +2%. Management says monetisation should improve.,Fact,S22;S25
+Motilal Oswal PWM,Watch-out,Thin disclosure,"Wealth net flows and ARR AUM are not given in rupees in the release reviewed, and the RM count (443) differs from an earlier deck (615).",Fact,S22;S24
+Kotak Private,Doing right,Integrated bank model,"Private Banking + Solitaire relationship value Rs 13.6 lakh crore across 90.8K families in Sep 2026, up from 10.8 lakh crore and 66K in Mar 2026.",Derived,S26;S28
+Kotak Private,Doing right,Franchise depth,Manages wealth for 60% of India's top-100 families; Euromoney named it India's best private bank for 2026.,Company claim and award,S29;S45
+Kotak Private,Doing right,Inorganic scale,"Agreed on 30 Jun 2026 to acquire Deutsche Bank's India retail, private and wealth business (about 1 billion euro AuM, 150,000 clients); closing expected by Sep 2027.","Secondary source, verify",S31
+Kotak Private,Watch-out,Not comparable or traceable,"No wealth-specific AUM growth, flows, profit or RM count found. Relationship value includes loans and deposits, so it overstates wealth compared with peers' AUM.",Fact,S26;S29
+Kotak Private,Watch-out,Base widened by Solitaire,"Family count jumped 37.6% in two quarters after the Solitaire programme (entry from Rs 75 lakh) ramped, so growth is not purely UHNI wins.",Inference,S26;S28;S30
+InCred Wealth,Doing right,Fast build,"From about 9,000 crore with 75+ RMs about a year after launch to a company-stated Rs 1,00,000 crore by June 2026.",Company claim,S39;S34
+InCred Wealth,Doing right,Broad family-office shelf,"Family governance, estate planning, PMS, AIFs, SIFs from Rs 10 lakh, GIFT City funds, plus an offshore platform of over 3 billion dollars in Singapore, Dubai and London.",Company claim,S33;S35
+InCred Wealth,Doing right,Talent magnet,"Launched InCred Black with veteran bankers formerly of Avendus, per press coverage.",Fact,S40
+InCred Wealth,Watch-out,AUM definition,"The firm's own legal notice says it distributes third-party products, so AUM is assets distributed or advised, not necessarily fee-earning managed assets. No audited wealth numbers reviewed.",Fact,S33
+InCred Wealth,Watch-out,Inconsistent RM count,Website says 400+ relationship managers; February 2026 press said 700+.,Fact,S33;S35
+InCred Wealth,Watch-out,Wealth inside a lender,"Parent InCred Holdings is mainly a lender (lending AUM 18,099 crore, Sep 2026) and listed flat on 16 Dec 2026 (129.80 vs issue 130).",Fact,S37;S36

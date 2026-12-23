@@ -1,0 +1,11 @@
+derived_id,firm,label,value,unit,formula
+d1,360 ONE,Wealth ARR net flows as % of closing wealth ARR AUM,4.35,% per quarter,"10,990 / 2,52,627"
+d2,Nuvama,Nuvama Private ARR net new money as % of closing ARR assets,7.93,% per quarter,"4,986 / 62,862"
+d3,Nuvama,Nuvama Wealth managed-product net new money as % of closing assets,7.15,% per quarter,"3,289 / 45,996 (company says 8% of opening)"
+d4,Anand Rathi Wealth,Total net inflows as % of closing AUM,3.86,% per quarter,"4,186 / 1,08,377"
+d5,Anand Rathi Wealth,Equity mutual funds as share of net inflows,68.49,%,"2,867 / 4,186"
+d6,360 ONE,ARR revenue as share of group revenue from operations,78.79,%,706 / 896
+d7,Kotak Private,"Relationship value growth, Mar to Sep 2026",25.93,% over 2 quarters,13.6 / 10.8 lakh crore
+d8,Kotak Private,"Family count growth, Mar to Sep 2026",37.58,% over 2 quarters,90.8K / 66K
+d9,InCred Wealth,AUM per RM using website RM count,250.0,Rs crore,"1,00,000 / 400 (143 if 700 RMs)"
+d10,Peer set,Median YoY growth of headline wealth AUM (4 peers),21.35,%,"median of 24.3, 16.0, 18.4, 58"

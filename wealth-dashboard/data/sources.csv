@@ -1,0 +1,49 @@
+source_id,name,source_type,url,used_for
+S01,360 ONE Q2 FY26 results update (company PDF),Primary,https://www.360.one/Content/Investors/360ONE-Q2-FY26-Results-Update.pdf,"Prior-year wealth ARR AUM, total AUM"
+S02,360 ONE Q1 FY27 investor presentation (NSE filing),Primary,https://nsearchives.nseindia.com/corporate/IIFLWAM_16072026155427_Investor_Presentation_signed.pdf,Cross-check of wealth ARR AUM trend
+S03,360 ONE Wealth website,Primary,https://www.360.one/wealth/home,"Families served, group AUM, services"
+S04,Investywise: 360 ONE Q2 FY27 call summary,Secondary,https://www.investywise.com/?p=121713,"Wealth ARR AUM, revenue, AM flows"
+S05,Quartr: 360 ONE Q2 FY27 summary,Secondary,https://quartr.com/events/360-one-wam-limited-360one-q2-26-27_FV7qlRFN,"Group AUM, ARR AUM, UBS flows"
+S06,Compounding AI: 360 ONE Q2 FY27 results analysis,Secondary,https://compoundingai.in/market-news/360one-q2-fy27-results-analysis,"Revenue, PAT, ARR revenue, cost-to-income, MTM"
+S07,Sovrenn: 360 ONE Q2 FY27 concall,Secondary,https://www.sovrenn.com/knowledge/360-one-concall-q2-fy27-results-compass-ai-live-ubs-flows-target-600-650m-outlook-strong,"Wealth net flows, attrition, flow mix, UBS"
+S08,Nuvama Q1 FY27 investor presentation (company PDF),Primary,https://www.nuvama.com/wp-content/uploads/2026/08/SE_InvestorPPT_Dollars.pdf,"RMs, families, client assets"
+S10,Nuvama Q2 FY27 earnings call transcript (company PDF),Primary,https://www.nuvama.com/wp-content/uploads/2026/11/SE_Transcipt_Q2FY27.pdf,"Client assets of 5.5 lakh crore, wealth 3.7 lakh crore"
+S11,Kotak Neo: Nuvama Q2 FY27 results,Secondary,https://www.kotakneo.com/news/stocks/nuvama-wealth-management-q2-fy27-results-share-price-in-focus/,Client asset split
+S12,Multibagg: Nuvama Private Q2 FY27 presentation summary,Secondary,https://www.multibagg.ai/market-pulse/articles/nuvama-private-recurring-revenue-growth-ppt-cmw4qnfn9003eu02rxrvlqbg8,"Private ARR assets, NNM, revenue, PBT"
+S13,Multibagg: Nuvama Wealth Q2 FY27 presentation summary,Secondary,https://www.multibagg.ai/market-pulse/articles/nuvama-wealth-mpis-growth-ppt-cmw4qnid7001lxk2r96p3o92f,"MPIS assets, NNM, loan book"
+S14,Compounding AI: Nuvama Q2 FY27 earnings call,Secondary,https://compoundingai.in/market-news/nuvama-q2-fy27-earnings-call,"Group P&L, leverage, guidance, strategy"
+S48,Nuvama Q2 FY26 earnings release (company PDF),Primary,https://www.nuvama.com/wp-content/uploads/2025/11/SE_InvestorPPT-1.pdf,Prior-year wealth management client assets
+S49,5paisa: Nuvama Q2 FY27 profit,Secondary,https://www.5paisa.com/blog/nuvama-wealth-management-q2-fy27-profit-rises-revenue-growth-client-assets-jump,"Reported PAT, asset services revenue"
+S50,Nuvama Q2 FY25 investor presentation (company PDF),Primary,https://www.nuvama.com/wp-content/uploads/2024/10/Nuvama_Investor-Presentation_Q2-FY-24-25.pdf,"RMs and wealth client assets two years earlier (3,05,824 crore; 1,300+ RMs)"
+S51,Nuvama Q1 FY26 earnings release (company PDF),Primary,https://www.nuvama.com/wp-content/uploads/2025/08/SE_InvestorPPT.pdf,Families a year earlier
+S16,Kotak Neo: Anand Rathi Wealth Q2 FY27,Secondary,https://www.kotakneo.com/news/stocks/anand-rathi-wealth-q2-fy27-profit-rises-and-declares-interim-dividend/,"AUM, adjusted PAT, families, RMs"
+S17,Bajaj Finserv: Anand Rathi Wealth Q2 FY27 table,Secondary,https://www.bajajfinserv.in/anand-rathi-quarterly-results,"AUM prior year, inflows"
+S18,Trade Brains: Anand Rathi Wealth Q2 analysis,Secondary,https://tradebrains.in/indian-markets/anand-rathi-wealth-q2-analysis-building-relationship-managers-instead-of-buying-growth-can-this-strategy-deliver-its-fy27-targets-12675027,"RMs, families, AUM per RM, inflows"
+S19,Compounding AI: Anand Rathi Wealth Q2 results analysis,Secondary,https://compoundingai.in/market-news/anandrathi-q2-fy27-results-analysis,"Revenue, reported PAT"
+S20,Sovrenn: Anand Rathi Wealth Q2 FY27 concall,Secondary,https://www.sovrenn.com/knowledge/anand-rathi-wealth-concall-q2-fy27-results-rs-4-186-cr-net-flows-23-pad-growth-global-expansion,"Guidance, wallet share"
+S21,Compounding AI: Anand Rathi Wealth Q2 call,Secondary,https://compoundingai.in/market-news/anandrathi-q2-fy27-earnings-call,"Attrition, wallet share"
+S53,Kotak Neo: Anand Rathi Wealth Q2 FY27 financials,Secondary,https://www.kotakneo.com/financial-results/anand-rathi-wealth-share-price-q2fy2026-27-results/,Reported profit change
+S22,Motilal Oswal Q2 FY27 press release (copy),Secondary,https://www.tripurastarnews.com/motilal-oswal-financial-services-reports-29-yoy-growth-in-operating-pat-for-q2fy27-led-by-69-growth-in-asset-management/,"Private wealth AUM, RMs, lending, PAT"
+S23,Trade Brains: Motilal Oswal Q2 FY26 release (copy),Secondary,https://tradebrains.in/mofsl-resilient-performance-led-by-annuity-businesses/,Prior-year private wealth AUM and PAT
+S24,Motilal Oswal Q1 FY26 investor presentation (company PDF),Primary,https://www.motilaloswalgroup.com/Downirvirdir/1879021051IR-PPT-Q1FY26.pdf,RM count and client criteria in an earlier deck
+S25,Sovrenn: Motilal Oswal Q2 FY27 concall,Secondary,https://www.sovrenn.com/knowledge/motilal-oswal-financial-services-q2-fy27-concall-rs-1-61-lakh-cr-amc-aum-outlook,"Combined asset and private wealth flows, profit share"
+S26,Kotak Q2 FY27 investor presentation (company PDF),Primary,https://www.kotak.bank.in/content/dam/Kotak/investor-relation/Financial-Result/QuarterlyReport/FY-2027/q2/investor-presentation/Q2FY27-Investor-Presentation.pdf,"Families and relationship value, Sep 2026"
+S27,Kotak Q1 FY27 investor presentation (company PDF),Primary,https://www.kotak.bank.in/content/dam/Kotak/investor-relation/governance/governance-sebi-tab/2026/investor-presentation/investorpresentation.pdf,"Families and relationship value, Jun 2026"
+S28,Kotak Q4 FY26 investor presentation (company PDF),Primary,https://www.kotak.bank.in/content/dam/Kotak/investor-relation/Financial-Result/QuarterlyReport/FY-2026/q4/investor-presentation/Q4FY26-Investor-Presentation.pdf,"Families and relationship value, Mar 2026"
+S29,Kotak Mahindra Bank annual report FY25 (company PDF),Primary,https://www.kotak.bank.in/content/dam/Kotak/investor-relation/Financial-Result/Annual-Reports/FY-2025/kotak-mahindra-bank/Kotak-Mahindra-Bank-Limited-FY25.pdf,"Top-100 families, relationship value Mar 2025"
+S30,Kotak Solitaire eligibility page (company website),Primary,https://www.kotak.bank.in/en/solitaire/get-started.html,Entry thresholds
+S31,wiki.private.law: Kotak Private,Secondary,https://wiki.private.law/en/kotak-private,"Deutsche Bank India deal (cites bank release, verify)"
+S32,Kotak Neo: Kotak Mahindra Bank Q2 FY27,Secondary,https://www.kotakneo.com/news/stocks/kotak-mahindra-bank-shares-rise-as-q2-fy27-advances-and-deposits-grow/,"Bank-level profit, context only"
+S33,InCred Wealth website (home page),Primary,https://www.incredwealth.com/,"AUM, RMs, offerings, legal notice"
+S34,InCred Wealth website (Grow your wealth page),Primary,https://www.incredwealth.com/grow-your-wealth/,"AUM as on June 2026, families"
+S35,Entrackr: InCred Wealth crosses Rs 1 lakh crore,Secondary,https://entrackr.com/news/incred-wealth-crosses-rs-1-lakh-cr-in-aum-within-6-years-of-launch-11093099,"700+ RMs, offshore AUM"
+S36,Entrackr: InCred shares debut,Secondary,https://entrackr.com/news/incred-shares-debut-at-near-issue-price-after-441x-ipo-subscription-12913435,Listing price
+S37,Finology: InCred Holdings IPO analysis,Secondary,https://ticker.finology.in/discover/market-update/incred-holdings-ipo-analysis,"Group lending AUM, H1 FY27 PAT"
+S38,Business Today: InCred Holdings UDRHP,Secondary,https://businesstoday.in/markets/ipo-corner/story/kkr-backed-incred-holdings-files-udrhp-with-sebi-for-ipo-fresh-issue-at-rs-1250-crore-530271-2026-05-07,Lending mix
+S39,Lokmat Times: InCred Wealth early growth,Secondary,https://www.lokmattimes.com/business/incred-wealth-in-hyper-growth-stage/amp,Early AUM and RMs
+S40,Free Press Journal: InCred Black launch,Secondary,https://www.freepressjournal.in/amp/business/incred-capital-launches-incred-black-veteran-bankers-join-uhni-wealth-push,InCred Black team
+S41,Angel One: Capgemini World Wealth Report 2026 (India),Secondary,https://www.angelone.in/news/economy/india-hnwi-population-hits-3-9-lakh-wealth-reaches-1-65-trillion-in-2025,HNWI population and wealth
+S42,Tribune: Knight Frank Wealth Report 2026 (India),Secondary,https://www.tribuneindia.com/news/business/indias-ultra-wealthy-population-forecast-to-reach-25217-by-2031-up-by-26-9-report/,UHNWI population
+S43,Mordor Intelligence: India private banking market,Market research,https://www.mordorintelligence.com/industry-reports/india-private-banking-market,Revenue-pool estimate (definition unclear)
+S44,The Report Cubes: India wealth management market,Market research,https://www.thereportcubes.com/report-store/wealth-management-market-india,Market-size estimate (definition unclear)
+S45,Euromoney: India private banking awards 2026,Secondary,https://wporigin.euromoney.com/article/28yzx8upz0w0wgog44scgowcw/private-banking/private-banking-awards-national-winners-2026-india/,Award for Kotak Private Banking

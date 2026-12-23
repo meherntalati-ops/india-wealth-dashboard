@@ -1,0 +1,64 @@
+firm,metric_key,metric,period,value,unit,prior_value,change_pct,change_basis,basis,definition,source_ids,confidence,note
+360 ONE,headline_aum,Wealth ARR AUM,Q2 FY27 (Sep 2026),252627,Rs crore,203208,24.3,YoY,Reported,Wealth-management fee-earning (ARR) AUM only. Excludes asset management and transactional/brokerage AUM.,S04;S01,High,"Prior-year figure from the company's own Q2 FY26 update; growth recomputes to 24.3%. Q1 FY27 company deck gave 2,41,896 (+24.2%)."
+360 ONE,total_aum,Group AUM (all businesses),Q2 FY27 (Sep 2026),899481,Rs crore,671625,31.0,YoY,Reported,"Wealth, asset management and transactional/brokerage AUM.",S05;S03;S01,Medium,"Reported +31.0%, but last year's published 6,71,625 implies +33.9%: prior-year base looks restated."
+360 ONE,net_flow,Wealth ARR net flows (quarter),Q2 FY27 (Sep 2026),10990,Rs crore,,,,Reported,Net new fee-earning assets in wealth in the quarter.,S07;S04,Medium,"Cross-check: 10,990 wealth + 1,492 asset management = 12,482 group ARR net flows reported."
+360 ONE,net_flow_group,Group ARR net flows (quarter),Q2 FY27 (Sep 2026),12482,Rs crore,10815,,,Reported,Wealth plus asset management. Prior value is Q1 FY27.,S05;S04,High,
+360 ONE,revenue,Revenue from operations (group),Q2 FY27 (Sep 2026),896,Rs crore,,17.4,YoY,Reported,"Group, not wealth-only.",S06;S04,Medium,Another summary says 17.5%.
+360 ONE,arr_revenue,ARR revenue (group),Q2 FY27 (Sep 2026),706,Rs crore,,27.4,YoY,Reported,"Recurring, fee-based revenue.",S06;S04,Medium,
+360 ONE,wealth_arr_revenue,Wealth ARR revenue,Q2 FY27 (Sep 2026),503,Rs crore,,40.5,YoY,Reported,Recurring revenue of the wealth business.,S07,Low,Single secondary source.
+360 ONE,profit,Profit after tax (group),Q2 FY27 (Sep 2026),302,Rs crore,,-4.4,YoY,Reported,Consolidated PAT.,S06,Medium,"Another source shows about 300 crore, -4.9%."
+360 ONE,op_pbt,Operating PBT (group),Q2 FY27 (Sep 2026),434,Rs crore,,19.6,YoY,Reported,Before mark-to-market style items.,S06;S04,Medium,
+360 ONE,mtm_gains,Fair-value (mark-to-market) gains,Q2 FY27 (Sep 2026),123.09,Rs crore,,-31.7,YoY,Reported,Treasury and investment gains in other income.,S06,Low,Single secondary source.
+360 ONE,attrition,AUM attrition (upper bound),Q1 FY27 as stated on Q2 call,0.25,% of AUM,,,,Company-stated,Company-wide: under 0.25% of AUM and under 0.5% of clients in the quarter.,S07,Medium,"Company-wide, not wealth-only."
+360 ONE,flow_mix,Share of net flows from existing clients,Q2 FY27 (Sep 2026),67,%,,,,Company-stated,"About two-thirds of net flows came from existing clients, one-third from new clients.",S07,Medium,Management said 'approximately'.
+360 ONE,families,Families and corporates served,Sep 2026 (website),9000,count,8500,5.9,YoY,Derived,"Website says 9,000+ UHNW/HNW families and corporates; Q2 FY26 update said 8,500+ relevant families. Wording differs, so treat growth as indicative.",S03;S01,Medium,
+360 ONE,cost_income_a,Cost-to-income ratio (source A),Q2 FY27 (Sep 2026),54.2,%,49.2,,,Reported,Group cost-to-income.,S06,Low,Conflicts with source B below. Not used in conclusions.
+360 ONE,cost_income_b,Cost-to-income ratio (source B),Q2 FY27 (Sep 2026),51.5,%,54.3,,,Reported,Group cost-to-income.,S07,Low,"Conflicts with source A. Also, a company deck puts Q1 at 51.3%."
+Nuvama,headline_aum,Wealth management client assets (Wealth + Private),Q2 FY27 (Sep 2026),371129,Rs crore,318574,16.0,YoY,Reported,"All client assets in Nuvama Wealth and Nuvama Private, fee-earning or not. Excludes asset services (custody).",S11;S10;S48,High,"Reported +16%. Prior year = Nuvama Wealth 1,07,769 + Nuvama Private 2,10,805 as summarised in the Q2 FY27 results coverage; recomputes to 16.5%."
+Nuvama,group_assets,Group client assets (incl. custody),Q2 FY27 (Sep 2026),546964,Rs crore,,25.0,YoY,Reported,"Includes 1,63,835 crore of asset services (custody and clearing), so not a wealth measure.",S11;S10,High,
+Nuvama,arr_aum,Fee-earning (ARR) assets: Private ARR + Wealth MPIS,Q2 FY27 (Sep 2026),108858,Rs crore,,,,Derived,"62,862 (Nuvama Private ARR-earning assets) + 45,996 (Nuvama Wealth managed products). Company reports +24% and +32% respectively.",S12;S13,Medium,"Sum computed here. Company's own figure including NPS is about 1.1 lakh crore, +27%."
+Nuvama,net_flow,Nuvama Private ARR net new money (quarter),Q2 FY27 (Sep 2026),4986,Rs crore,,,,Reported,Record quarter.,S12,Medium,
+Nuvama,net_flow_wealth,Nuvama Wealth managed-products net new money (quarter),Q2 FY27 (Sep 2026),3289,Rs crore,,,,Reported,Record quarter. About 8% of opening managed-product assets.,S13,Medium,
+Nuvama,revenue,Wealth management revenue (Private 226 + Wealth 275),Q2 FY27 (Sep 2026),501,Rs crore,438,14.4,YoY,Derived,"Sum of the two segments' reported revenue (226 + 275). Prior year backed out from the reported segment growth rates (+15%, +14%), so it is approximate.",S12;S13,Medium,"Prior value is derived, not read from a filing."
+Nuvama,group_revenue,Group revenue,Q2 FY27 (Sep 2026),937,Rs crore,,21,YoY,Reported,All businesses including asset services and capital markets.,S14;S11,Medium,
+Nuvama,profit,Operating profit after tax (group),Q2 FY27 (Sep 2026),319,Rs crore,,26,YoY,Reported,Before a one-time 16 crore charge.,S14;S11,Medium,
+Nuvama,profit_reported,Reported profit after tax (group),Q2 FY27 (Sep 2026),304,Rs crore,,19.5,YoY,Reported,After a one-time 16 crore charge.,S14;S49,Medium,
+Nuvama,roe,Return on equity,Q2 FY27 (Sep 2026),29,%,,,,Company-stated,Approximate.,S14,Medium,
+Nuvama,recurring_a,ARR share of Nuvama Private revenue (source A),Q2 FY27 (Sep 2026),68,%,,,,Reported,,S12,Low,Conflicts with source B.
+Nuvama,recurring_b,ARR share of Nuvama Private revenue (source B),Q2 FY27 (Sep 2026),64,%,,,,Company-stated,Management said about 64% on the call.,S14,Low,Conflicts with source A.
+Nuvama,rms,Wealth relationship managers,Q1 FY27 deck,1250,count,1300,,,Reported,"Company deck says 1,250+. Two years earlier (Q2 FY25) it said 1,300+, so RM count is flat to lower.",S08;S50,High,"Change is over two years, not one."
+Nuvama,families,Ultra-high-net-worth families,Q1 FY27 deck,4850,count,4400,10.2,YoY,Derived,"Company deck: 4,850+ families; a year earlier 4,400+.",S08;S51,High,
+Nuvama,lending_book,Wealth loan book,Q2 FY27 (Sep 2026),6360,Rs crore,,60,YoY,Reported,Loans to Nuvama Wealth clients.,S13,Medium,
+Nuvama,leverage,Debt-to-equity,Q2 FY27 (Sep 2026),2.9,x,,,,Company-stated,About 2.9x versus management comfort of about 2.5x. No H1 dividend declared.,S14,Medium,
+Anand Rathi Wealth,headline_aum,Assets under management,Q2 FY27 (Sep 2026),108377,Rs crore,91568,18.4,YoY,Reported,"Total client AUM, wealth only.",S16;S17,High,Four outlets give the same figure.
+Anand Rathi Wealth,net_flow,Total net inflows (quarter),Q2 FY27 (Sep 2026),4186,Rs crore,3002,39,YoY,Reported,Record quarter.,S17;S18,High,
+Anand Rathi Wealth,net_flow_equity_mf,Equity mutual fund net inflows (quarter),Q2 FY27 (Sep 2026),2867,Rs crore,,39,YoY,Reported,,S17,High,
+Anand Rathi Wealth,revenue,Revenue from operations,Q2 FY27 (Sep 2026),343.99,Rs crore,297.4,15.7,YoY,Reported,Wealth business revenue. Prior year backed out from the reported growth rate.,S19,Medium,Total income 356.6 crore (+16%) per another source.
+Anand Rathi Wealth,profit,Adjusted PAT,Q2 FY27 (Sep 2026),121.9,Rs crore,,22.2,YoY,Reported,"Excludes fair-value gains, employee share-option costs and related tax.",S16;S17,High,
+Anand Rathi Wealth,profit_reported,Reported PAT,Q2 FY27 (Sep 2026),89.26,Rs crore,,-10.65,YoY,Reported,Statutory profit after tax.,S19;S53,Medium,Gap to adjusted PAT comes from fair-value gains and share-option expenses.
+Anand Rathi Wealth,rms,Relationship managers,Q2 FY27 (Sep 2026),431,count,386,11.7,YoY,Reported,,S18;S16,High,
+Anand Rathi Wealth,families,Active client families,Q2 FY27 (Sep 2026),14309,count,12781,12.0,YoY,Reported,,S18;S16,High,
+Anand Rathi Wealth,aum_per_rm,AUM per relationship manager,Q2 FY27 (Sep 2026),246,Rs crore,231,6.5,YoY,Reported,Company-reported.,S18,Medium,
+Anand Rathi Wealth,attrition,Client AUM attrition,Q2 FY27 (Sep 2026),0.17,% of AUM,,,,Company-stated,,S21,Medium,
+Motilal Oswal PWM,headline_aum,Private wealth AUM,Q2 FY27 (Sep 2026),300000,Rs crore,187000,58,YoY,Reported,"Press release says about 3 lakh crore, +58% YoY. Includes assets that earn little or no recurring fee.",S22;S23,Medium,Prior year 1.87 lakh crore (Q2 FY26). Rounded in the release.
+Motilal Oswal PWM,arr_growth,Private wealth ARR AUM growth,Q2 FY27 (Sep 2026),,Rs crore,,28,YoY,Reported,Amount in rupees not stated in the release reviewed.,S22,Medium,
+Motilal Oswal PWM,net_flow_growth,Private wealth net flows growth,Q2 FY27 (Sep 2026),,Rs crore,,65,QoQ,Reported,Amount in rupees not stated in the release reviewed.,S22,Medium,
+Motilal Oswal PWM,net_flow_combined,"Net inflows, asset + private wealth combined",Q2 FY27 (Sep 2026),12477,Rs crore,,,,Reported,"Both businesses together, not wealth-only.",S25,Low,Figure truncated in the summary.
+Motilal Oswal PWM,profit,Private wealth profit after tax growth,Q2 FY27 (Sep 2026),,Rs crore,110,2,YoY,Reported,"Amount not stated; Q2 FY26 was 110 crore, so about 112 crore.",S22;S23,Medium,Against a high base (Q2 FY26 grew 23%).
+Motilal Oswal PWM,rms,Relationship managers,Q2 FY27 (Sep 2026),443,count,,15,YoY,Reported,Per the Q2 FY27 release summary.,S22,Low,"An earlier company deck (Q1 FY26) says 615 RMs, so the perimeter differs."
+Motilal Oswal PWM,lending_book,Private wealth lending book,Q2 FY27 (Sep 2026),7333,Rs crore,,90,YoY,Reported,,S22,Medium,
+Motilal Oswal PWM,segment_profit_share,Asset + private wealth share of group operating profit,Q2 FY27 (Sep 2026),58,%,,43,YoY,Reported,Combined segment; the 43% is growth of that segment's operating profit.,S22;S25,Medium,
+Kotak Private,headline_aum,"Relationship value, Private Banking + Solitaire (bank and group)",Q2 FY27 (Sep 2026),1360000,Rs crore,1080000,25.9,Over 2 quarters,Derived,"Advances + deposits + demat + investments. Includes loans and deposits, so it is NOT comparable with peers' AUM.",S26;S28,Medium,Prior value is March 2026. The Q2 FY27 deck extract shows 13.6 lakh; unit read as lakh crore from the earlier Q1 (12.7) and Q4 (10.8) decks.
+Kotak Private,families,Families in Private Banking + Solitaire,Q2 FY27 (Sep 2026),90800,count,66000,37.6,Over 2 quarters,Derived,"Solitaire (launched May 2025) lowers the entry bar, so growth partly reflects the programme.",S26;S28,Medium,March 2026 base 66K; June 2026 78.2K.
+Kotak Private,rv_fy25,"Relationship value, Private Banking + Priority",31 Mar 2025,920000,Rs crore,,,,Reported,"Rs 9,20,000 crore or more.",S29,High,
+Kotak Private,top100,Share of India's top-100 families managed,FY25,60,%,,,,Company-stated,Company annual report.,S29,High,
+Kotak Private,entry_solitaire,Solitaire entry (salaried families),2026,75,Rs lakh,,,,Reported,"Relationship value of 75 lakh for salaried, 1 crore for self-employed.",S30,High,
+Kotak Private,db_deal_aum,Deutsche Bank India wealth acquisition: assets,Signed 30 Jun 2026,1,EUR bn,,,,Reported,"About 1 billion euro of AuM, about 150,000 clients, price about 282 crore; closing expected by Sep 2027.",S31,Low,Secondary source citing the bank's release. Verify.
+Kotak Private,bank_profit,Kotak Mahindra Bank consolidated PAT (context),Q2 FY27 (Sep 2026),5645,Rs crore,,26.3,YoY,Reported,"Whole bank, not wealth.",S32,Medium,
+InCred Wealth,headline_aum,AUM (company-stated),As on Jun 2026,100000,Rs crore,,,,Company-stated,"Company website says Rs 1,00,000 crore (global and domestic). The same site says the entity distributes third-party products. Not audited, definition not disclosed.",S34;S33,Medium,Press in Feb 2026 also said 'over Rs 1 lakh crore'.
+InCred Wealth,rms,Relationship managers,Jun 2026 (website),400,count,,,,Company-stated,Website says 400+.,S33,Medium,"Feb 2026 press said 700+ (S35), probably counting all professionals."
+InCred Wealth,families,"Families, executives and entrepreneurs served",Jun 2026 (website),6400,count,,,,Company-stated,,S34,Medium,
+InCred Wealth,offshore_aum,Offshore assets (InCred Global Wealth),Feb 2026,3,USD bn,,,,Company-stated,"Teams in Singapore, Dubai and London.",S35,Medium,
+InCred Wealth,early_aum,AUM about one year after launch,About 2020-21,9000,Rs crore,,,,Company-stated,"With 75+ relationship managers and 1,600+ clients.",S39,Low,
+InCred Wealth,group_lending_aum,InCred Holdings lending AUM (not wealth),Sep 2026,18099,Rs crore,,,,Reported,"The listed parent is mainly a lender; this is its loan book, not wealth AUM.",S37,Medium,
+InCred Wealth,listing_price,Listing price vs issue price (Rs 130),16 Dec 2026,129.8,Rs per share,,,,Reported,Listed 0.15% below issue price.,S36,Medium,
